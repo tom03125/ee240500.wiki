@@ -13,7 +13,7 @@
  此次lab將要學習取得感測器所感測的數據，使用三軸加速度計就是為了要得到感測的資料數據。
  2.5、2.6、2.7小節都有提到三軸加速度計，討論透過相同的加速度計以不同的方法去取得數據。
 
-* **Questions about the topic or our lab**
+* **Questions about the topic or our lab**  
 為何要使用ssh，ssh is more flexible (no limit to one console)可以再深入講解嗎   
 
 ### Web framework like ruby on rails, django, etc.
@@ -25,5 +25,5 @@
 * **Related parts of our lab**  
  此次lab要學習傳感器數據的採集與網路的融合，需要透過Web framework去架設出能整合的平台。
   
-* **Questions about the topic or our lab**
+* **Questions about the topic or our lab**  
  透過lab5內容，對Web framework應用方面不清楚，希望能再提到深入點
