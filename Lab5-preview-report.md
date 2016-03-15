@@ -11,14 +11,19 @@
 
 * **Related parts of our lab**  
  此次lab將要學習取得感測器所感測的數據，使用三軸加速度計就是為了要得到感測的資料數據。
- 2.5、2.6、2.7小節都有提到三軸加速度計
+ 2.5、2.6、2.7小節都有提到三軸加速度計，討論透過相同的加速度計以不同的方法去取得數據。
+
 * **Questions about the topic or our lab**
- contents   
+為何要使用ssh，ssh is more flexible (no limit to one console)可以再深入講解嗎   
 
 ### Web framework like ruby on rails, django, etc.
 * **Introduction**  
- contents 
+ 所謂的框架就是制定好了一套規範和慣例，讓開發者在該架構下來進行開發。
+ Ruby on Rails是使用Ruby這套開放原始碼、物件導向程式語言所開發的Web開發框架，主要用於開發資料庫網站應用程式。Rails是一套專業的開發 框架，採用了MVC(Model-View-Control)模式、內建支援單元測試和整合測試、支援Ajax和RESTful介面、ORM機制，以及支援各種最新的業界標準像是HTML5、JQuery等等功能。
+ Django 是一個用 Python 所寫的高階網頁框架，它可以讓人快速的開發實用又乾淨的網頁。Django 原是兩年前因應某一個線上新聞網站的運作開發而成的，它的設計主要是為了能處理密集的新聞資料，以及讓網站開發者可以在最短的時間內看到網站開發的內容。Django 最重要就是可以讓你快速開發一個高效能及精緻的網站。 
+
 * **Related parts of our lab**  
- contents  
+ 此次lab要學習傳感器數據的採集與網路的融合，需要透過Web framework去架設出能整合的平台。
+  
 * **Questions about the topic or our lab**
- contents    
+ 透過lab5內容，對Web framework應用方面不清楚，希望能再提到深入點
